@@ -29,18 +29,10 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Inusha-Damruwan&show_icons=true&theme=tokyonight)
-
----
-
 ## 🔥 GitHub Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Inusha-Damruwan&theme=tokyonight)
 
 ---
 
-## 👀 Profile Views
 
-![Profile Views](https://komarev.com/ghpvc/?username=Inusha-Damruwan)
